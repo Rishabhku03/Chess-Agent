@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "candidate_sha256": "8a1a4b859dcf8c357026d30b35540bb1bc317d19ae19fa24ecf4c60ac4184dda",
+  "original_sha256": "fa7decf7be73fb905b9288bd26edcf35a8a478c6170d55f4083496c57968cf7e",
+  "baseline_reused": true,
+  "records": 360,
+  "candidate_games": 180,
+  "opponents": 43,
+  "full_series_reports": 86,
+  "pgn_files": 360,
+  "focused_tests": 9,
+  "project_tests": 74,
+  "final_validator_passed": true,
+  "word_sha256": "fde0b4397a11dc2d45ef76e9745a917285161797d966b30116e328ab8ad54279",
+  "word_pages": 8,
+  "all_word_pages_visually_inspected": true,
+  "representative_game_replays_visually_inspected": true,
+  "kit_and_constraints_unchanged": true,
+  "public_word_sha256": "542d3c2e481415db64f98b770b37e85fa9220a63946542cb5b6ebe775fb06742",
+  "public_word_privacy_scrubbed": true,
+  "public_word_pages_visually_inspected": 8
+}

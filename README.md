@@ -1,44 +1,83 @@
-# Chess Agent Competition
+# Chess Agent: iterative deepening under a clock
 
-My individual project for ECE-GY 6263 Game Theory, Fall 2026. I plan to build a Python chess agent and test whether it scores more points when it adjusts its thinking time to the clock. [Competition site](https://jiahe-zhang-t.github.io/chess-tournament/index.html)
+A Python chess agent for ECE-GY 6263 Game Theory, Fall 2026. The selected policy, **KiKu**, uses iterative deepening and alpha-beta negamax to choose moves under a fixed computation budget. This repository includes the final agent, its earlier baseline, regression tests, a local testing app and experiment evidence.
 
-## How the competition works
+## Agent design
 
-Each student builds and validates one agent. On every turn, the course runner gives the agent the current position, move history, and clock information. The agent must return a legal move in UCI notation, such as `e2e4`. Each side starts with 30 seconds, gets 0.3 seconds back after an accepted move, and has at most 5 seconds per decision or the remaining clock, whichever is less. An illegal move, crash, or timeout forfeits the game. [Student Guide](https://jiahe-zhang-t.github.io/chess-tournament/materials/guide.pdf), [competition rules](https://jiahe-zhang-t.github.io/chess-tournament/materials/rules.pdf)
+- Establish an evaluated legal fallback before starting expensive search.
+- Screen root moves for immediate mating replies within a bounded time slice.
+- Search increasing depths with alpha-beta negamax, quiescence, transposition caching and move ordering; retain the last completed result when time runs out.
+- Verify observed board history and include repetition context and the halfmove clock in cache keys; normalize cached mate distances.
+- Evaluate material, fixed piece-square terms, pawn structure and king safety. The active configuration uses no learned opponent model or pretrained weights.
 
-Each valid entry plays 32 games against four hidden instructor opponents and four games against each other valid student entry. Both stages use positions played with colors reversed. When there are at least two valid entries, staff average the two stage scores and send the top-ranked agents to a seeded playoff. Tournament performance is worth 10 of the 100 term project points. The course also expects a controlled experiment, a presentation, and a report that explains the design and analyzes the results. [Competition format](https://jiahe-zhang-t.github.io/chess-tournament/competition.html), [project description](https://jiahe-zhang-t.github.io/chess-tournament/materials/project.pdf)
+The depth ceiling is six, the normal internal move budget is at most 0.9 seconds, and the cache holds up to 30,000 entries. Search is approximate: it does not solve chess or establish a Nash equilibrium. The game-theoretic focus is bounded rationality and adversarial decision making under a deadline.
 
-## How I plan to build the agent
+## Local results
 
-1. Start with a small, dependable agent. I'll read the position from the starter API, generate legal moves with `chess`, and save a fallback before searching. I'll check that the agent can finish games as both White and Black.
-2. Add alpha-beta negamax to look ahead at my moves and the opponent's replies. With iterative deepening, the agent will search one depth at a time and play the best move from its last completed search when time runs short.
-3. Begin with material scoring, then add my own piece-square tables so the agent can distinguish between positions with the same material. If time allows, I'll test whether looking a little farther ahead in tactical positions helps avoid bad trades and missed threats.
+The completed comparison used 43 local strategy variants and the same openings, colors and seeds for both versions. The original results were reused from an earlier run; only the improved agent was run for the final comparison.
 
-## How I plan to test it
+| Version | Games | Wins | Draws | Losses | Points | Agent faults |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original baseline | 180 | 145 | 17 | 18 | 153.5 / 180 (85.28%) | 0 |
+| Improved agent | 180 | 180 | 0 | 0 | 180 / 180 (100%) | 0 |
 
-I'll use Random to catch basic faults and Greedy to see how the agent handles an opponent that goes after immediate gains. Then I'll play against the starter's shallow minimax example and earlier versions of my own agent. I'll test quiet positions, tactical positions, and endgames so I can see where a change helps and where it costs points.
+These are local experimental results, not official competition results or a class ranking. Opponents share a common engine, some configurations are duplicated, and some catalogue methods are approximations. The sample includes 18 opponents selected because they previously beat the baseline. Separate run timing and host load remain limitations. This evaluates the combined improvement package, not a single-feature ablation. See [evaluation details](evaluation/README.md) and [per-opponent scores](evaluation/results/scores.csv).
 
-For the main experiment, I'll compare a fixed thinking budget with one that adjusts to the remaining clock. I'll keep the search and evaluation identical, play the same starting positions with colors reversed, and reserve a separate set of positions for the final comparison. I'll track match points, timeouts, and time remaining. I'll review the replays to distinguish losses caused by chess decisions from losses caused by the clock.
+## Setup and use
 
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and run from the repository root. The project pins CPython 3.12.13 and `chess==1.11.2`.
 
-
-## Local setup
-
-1. Install `uv`. [Installation instructions](https://docs.astral.sh/uv/getting-started/installation/)
-2. Download Starter v1.1 and extract it to a writable folder. A short path such as `C:\ChessTournament` works well on Windows. The starter pins CPython 3.12.13 and `chess==1.11.2`. [Starter download](https://jiahe-zhang-t.github.io/chess-tournament/downloads/Chess_Agent_Competition_Starter_v1.1.zip)
-3. On Windows, run `START_HERE_WINDOWS.cmd`. On macOS or Linux, run `chmod +x START_HERE_MACOS_LINUX.sh` and then `./START_HERE_MACOS_LINUX.sh`. Chess Agent Test Space opens in a local browser tab. [Student Guide](https://jiahe-zhang-t.github.io/chess-tournament/materials/guide.pdf)
-4. Copy `workspace/TEMPLATE_agent.py` to `workspace/<NetID>.py` in the extracted starter. Replace the first-legal-move policy with your implementation and set a public nickname that contains no personal identifiers.
-
-Run these commands from the extracted starter folder. Replace `YOUR_NETID.py` with the actual filename.
-
-```powershell
+```sh
 uv sync --frozen
-uv run python -m chess_student_app.cli validate workspace/TEMPLATE_agent.py
-uv run python -m chess_student_app.cli validate workspace/YOUR_NETID.py
-uv run python -m chess_student_app.cli match --agent workspace/YOUR_NETID.py --opponent random --games 20
-uv run python -m chess_student_app.cli match --agent workspace/YOUR_NETID.py --opponent greedy --games 20
+uv run python -m chess_student_app.cli validate submission/agent001.py
+uv run python -m chess_student_app.cli match --agent submission/agent001.py --opponent greedy --games 4
 ```
 
-The template checks the installation. For the final file, look for `READY TO SUBMIT` in the browser or `PASSED — SUBMISSION READY` in the CLI. Review the game reports for faults and clock usage, and save PGNs for the project analysis. Random and Greedy are local practice opponents. Staff calculate official scores separately. [Student Guide](https://jiahe-zhang-t.github.io/chess-tournament/materials/guide.pdf)
+To open the supplied local test app:
 
+```sh
+uv run python -m chess_student_app
+```
 
+Select `submission/agent001.py` when adding the agent. The app runs locally; it does not upload anything to the course.
+
+## Tests and archived-data audit
+
+```sh
+uv run python -m unittest discover -s tests -v
+uv run python -m evaluation.restore_variants
+uv run python -m unittest discover -s experiments/tests -t . -v
+uv run python -m evaluation.audit
+```
+
+The focused suite contains nine regressions for the final policy. The original project suite contains 74 tests for the engine, catalogue, league and packaging. The audit checks the published source hashes, archived schedule, legal moves, terminal results, scores and PGNs. The 70 frozen opponent files and historical text logs are preserved in `evaluation/evidence.zip`. The restore command checks their hashes before writing local, Git-ignored copies for the experiment suite. The data audit reads directly from the archive; extraction is unnecessary for auditing or running the final agent.
+
+## Repository layout
+
+| Path | Purpose |
+| --- | --- |
+| `submission/agent001.py` | Exact selected single-file agent |
+| `submission/Chess_agent_explaination.docx` | Eight-page implementation and game-theory explanation |
+| `tests/` | Final-agent regressions and tactical fixtures |
+| `evaluation/` | Baseline, matched records, combined PGN, scores, audit and evidence archive |
+| `experiments/` | Original engine, catalogue, variant generator, league tools, tests and freeze manifest |
+| `chess_tournament_api/`, `chess_student_app/`, `public_agents/` | Supplied course interface, local runner and practice opponents |
+| `docs/research/` | Earlier design research and engineering recommendations; not current measured rankings |
+
+All 360 games are consolidated in `evaluation/results/games.pgn`. Historical league summaries and the 70 frozen variants are preserved in `evaluation/evidence.zip`.
+
+The generator produces the earlier catalogue variants. It does not regenerate the final improved agent. Keep `submission/agent001.py` unchanged when reproducing its results.
+
+## Competition contract and source identity
+
+The course contract is one NetID-named Python file, at most 1 MiB, using the supplied API, standard library and permitted chess package. Each agent has one vCPU, 512 MiB, a 30-second initial clock plus 0.3 seconds per accepted move, and at most five seconds or its remaining clock per decision. The submitted policy starts no threads/processes, loads no external data or pretrained models, and performs no network access. The local controller starts workers for testing; those development processes are separate from the agent.
+
+Selected file: 52,224 bytes; SHA-256:
+
+```text
+8a1a4b859dcf8c357026d30b35540bb1bc317d19ae19fa24ecf4c60ac4184dda
+```
+
+The public filename uses a neutral identifier for privacy; the Python source bytes match the selected policy. Personal identifiers in archived records and the companion document have been replaced consistently, and Word author metadata was removed. This repository does not establish which file was uploaded to Gradescope. For a course submission, use the assigned NetID as the filename. The course agent upload accepts only the Python file; the Word explanation is supporting material and does not replace the required report or presentation.
+
+See [sources and attribution](docs/ATTRIBUTION.md) for the course links, starter components and development assistance. Official competition results have not been added to this repository.

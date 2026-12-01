@@ -1,0 +1,186 @@
+{
+  "complete": true,
+  "games_completed": 360,
+  "games_expected": 360,
+  "totals": {
+    "old": {
+      "all": {
+        "games": 180,
+        "wins": 145,
+        "draws": 17,
+        "losses": 18,
+        "points": 153.5,
+        "faults": 0,
+        "opponent_faults": 0,
+        "percentage": 85.27777777777777
+      },
+      "benchmark": {
+        "games": 16,
+        "wins": 14,
+        "draws": 0,
+        "losses": 2,
+        "points": 14.0,
+        "faults": 0,
+        "opponent_faults": 0,
+        "percentage": 87.5
+      },
+      "student": {
+        "games": 164,
+        "wins": 131,
+        "draws": 17,
+        "losses": 16,
+        "points": 139.5,
+        "faults": 0,
+        "opponent_faults": 0,
+        "percentage": 85.0609756097561
+      },
+      "challenge": {
+        "games": 80,
+        "wins": 61,
+        "draws": 1,
+        "losses": 18,
+        "points": 61.5,
+        "faults": 0,
+        "opponent_faults": 0,
+        "percentage": 76.875
+      },
+      "additional": {
+        "games": 100,
+        "wins": 84,
+        "draws": 16,
+        "losses": 0,
+        "points": 92.0,
+        "faults": 0,
+        "opponent_faults": 0,
+        "percentage": 92.0
+      }
+    },
+    "candidate": {
+      "all": {
+        "games": 180,
+        "wins": 180,
+        "draws": 0,
+        "losses": 0,
+        "points": 180.0,
+        "faults": 0,
+        "opponent_faults": 0,
+        "percentage": 100.0
+      },
+      "benchmark": {
+        "games": 16,
+        "wins": 16,
+        "draws": 0,
+        "losses": 0,
+        "points": 16.0,
+        "faults": 0,
+        "opponent_faults": 0,
+        "percentage": 100.0
+      },
+      "student": {
+        "games": 164,
+        "wins": 164,
+        "draws": 0,
+        "losses": 0,
+        "points": 164.0,
+        "faults": 0,
+        "opponent_faults": 0,
+        "percentage": 100.0
+      },
+      "challenge": {
+        "games": 80,
+        "wins": 80,
+        "draws": 0,
+        "losses": 0,
+        "points": 80.0,
+        "faults": 0,
+        "opponent_faults": 0,
+        "percentage": 100.0
+      },
+      "additional": {
+        "games": 100,
+        "wins": 100,
+        "draws": 0,
+        "losses": 0,
+        "points": 100.0,
+        "faults": 0,
+        "opponent_faults": 0,
+        "percentage": 100.0
+      }
+    }
+  },
+  "baseline_reused": true,
+  "candidate_games_completed": 180,
+  "kit_and_constraints_unchanged": true,
+  "resources": {
+    "old": {
+      "max_move_seconds": 0.9219999999913853,
+      "mean_move_seconds": 0.7944947113264637,
+      "peak_rss_mib": 18.546875,
+      "peak_commit_mib": 13.5234375
+    },
+    "candidate": {
+      "max_move_seconds": 0.9219999999913853,
+      "mean_move_seconds": 0.8093103448268708,
+      "peak_rss_mib": 22.57421875,
+      "peak_commit_mib": 16.1953125
+    }
+  },
+  "terminations": {
+    "old": {
+      "checkmate": 163,
+      "threefold_repetition": 17
+    },
+    "candidate": {
+      "checkmate": 180
+    }
+  },
+  "source_hash_checks": {
+    "old": true,
+    "candidate": true,
+    "B1": true,
+    "C1": true,
+    "B14": true,
+    "B18": true,
+    "B2": true,
+    "B21": true,
+    "B23": true,
+    "B27": true,
+    "B30": true,
+    "B31": true,
+    "B32": true,
+    "B33": true,
+    "B4": true,
+    "B41": true,
+    "B7": true,
+    "C2": true,
+    "C31": true,
+    "C8": true,
+    "C5": true,
+    "C32": true,
+    "C34": true,
+    "C29": true,
+    "C15": true,
+    "C4": true,
+    "C30": true,
+    "C12": true,
+    "C35": true,
+    "C24": true,
+    "C7": true,
+    "C37": true,
+    "C10": true,
+    "B5": true,
+    "B12": true,
+    "B15": true,
+    "B35": true,
+    "B26": true,
+    "B8": true,
+    "B11": true,
+    "B28": true,
+    "B22": true,
+    "B25": true,
+    "B29": true,
+    "B36": true
+  },
+  "audit_issues": [],
+  "candidate_selected": true
+}

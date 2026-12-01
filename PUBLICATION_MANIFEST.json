@@ -1,0 +1,425 @@
+{
+  "description": "Privacy-scrubbed publication content, excluding this manifest itself. Public filenames and record labels use neutral identifiers; source bytes and game results are preserved.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 181,
+      "sha256": "c9c1fc4e6bdfe57e0794d45aff0dece5b819d301a8b1369cd3ca5b25abef339b"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 290,
+      "sha256": "68447d20f98a1b51f548980b53dbaac18a16290b702f65d4d437c4cf09826538"
+    },
+    {
+      "path": ".python-version",
+      "bytes": 9,
+      "sha256": "cfce9ce745008429b7b1325b1e490f8e30d66e35d5ad59f84240105282eedbcb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6233,
+      "sha256": "b8f39b74d702a2dc9617073a6a53ef76fc77c9575c6d1c54eead8de360035098"
+    },
+    {
+      "path": "START_HERE_MACOS_LINUX.sh",
+      "bytes": 257,
+      "sha256": "2286ecddbf5b9fdd7f7601fd9e6016d7ea468ef457f6e8f7b3d5a8d37aee61f1"
+    },
+    {
+      "path": "START_HERE_WINDOWS.cmd",
+      "bytes": 438,
+      "sha256": "41b8f6ff9c36f6997a59a6705d26ccb212b802ebdcba00ff6a9bb9db8e9c597c"
+    },
+    {
+      "path": "chess_student_app/__init__.py",
+      "bytes": 46,
+      "sha256": "6d77f23f0b9b74cbdab2cc4c3058ccc748496aca9d4465156f46a5203330ccbd"
+    },
+    {
+      "path": "chess_student_app/__main__.py",
+      "bytes": 52,
+      "sha256": "c97c59391a03d4704f06fc7592d32f9c346e6688c02ae1691bec8f2d2f985fe7"
+    },
+    {
+      "path": "chess_student_app/agent_process.py",
+      "bytes": 5861,
+      "sha256": "7e829388356a5cf3a10d3773bae2e4dd8731c4acf54ad67eb60d35c0caad27fd"
+    },
+    {
+      "path": "chess_student_app/cli.py",
+      "bytes": 2152,
+      "sha256": "b5b777327d4a3749ef28ec507ce0fb71d9e5195bded78e7671088b5002180b0b"
+    },
+    {
+      "path": "chess_student_app/controller.py",
+      "bytes": 13638,
+      "sha256": "8149e0c5780fb87af559c9a9d8eab5b0a514a1c572a43825927ffb852ccaf016"
+    },
+    {
+      "path": "chess_student_app/local_match.py",
+      "bytes": 3361,
+      "sha256": "5d2e068046ae456dd4b20ae71691e2fda269bb334d9deef3f8d3d7375015b5c3"
+    },
+    {
+      "path": "chess_student_app/protocol.py",
+      "bytes": 1011,
+      "sha256": "1b82b35afd35a64a8d14b2d95bc37adcabcba70e35d86d8eafb9accbdb65caf8"
+    },
+    {
+      "path": "chess_student_app/reporting.py",
+      "bytes": 23855,
+      "sha256": "4f9232efbd20315a5b573f09a3cd1c40ccf0eed883f3dae04516868a18707e61"
+    },
+    {
+      "path": "chess_student_app/server.py",
+      "bytes": 9195,
+      "sha256": "11b297b8434f2e46e114b8649f3c9499ff34f28198a21d90f31c5ca3fe89b7a9"
+    },
+    {
+      "path": "chess_student_app/static/app.js",
+      "bytes": 11728,
+      "sha256": "08f4c8921d55f00e61dafae0c80cc150db4c549a06a10db5e2f0d0b5f258b33b"
+    },
+    {
+      "path": "chess_student_app/static/index.html",
+      "bytes": 2390,
+      "sha256": "c1ab81e654559f39b8418e68530adeacaf3feabb2214bd5094912d6daf8a4d7c"
+    },
+    {
+      "path": "chess_student_app/static/style.css",
+      "bytes": 4427,
+      "sha256": "490ece6c1f657cd087ec553c0d79030a19bafba4c58e37fd57683dc34299fd17"
+    },
+    {
+      "path": "chess_student_app/validation.py",
+      "bytes": 8360,
+      "sha256": "016174a5829ac9bd5f05058f4adc03b89be7cc1660f6595294b2f24c554354af"
+    },
+    {
+      "path": "chess_student_app/worker.py",
+      "bytes": 5144,
+      "sha256": "c5f2ea9dc03fcb9a9d8fb1d294fabc000fe07baeaac4f783c295c090e11e4e07"
+    },
+    {
+      "path": "chess_tournament_api/__init__.py",
+      "bytes": 160,
+      "sha256": "741d3c134a1014ab26f6bd4aabcb072502c83c4a7a04a81c7e43848f6aa8a3b6"
+    },
+    {
+      "path": "chess_tournament_api/models.py",
+      "bytes": 2876,
+      "sha256": "6f2ce4b58995317d32446165565ed62b8110533236ecb0e234b0b6c53db1d529"
+    },
+    {
+      "path": "chess_tournament_api/version.py",
+      "bytes": 21,
+      "sha256": "1fc956a53b3f17bfeb8e582dfe8590a2e43cb4135c00d2c56cee34cbc069eb23"
+    },
+    {
+      "path": "docs/ATTRIBUTION.md",
+      "bytes": 1508,
+      "sha256": "1a9d0c7faa5a1627879c9da1642ef43b3335a697cc981012239c3220b34b7aaa"
+    },
+    {
+      "path": "docs/COMPETITION_CONTRACT.md",
+      "bytes": 2279,
+      "sha256": "16f5da974108fbea5766659912b9aa1ab164a4f8b45df32559537bf3d424b7ab"
+    },
+    {
+      "path": "docs/research/IMPROVEMENT.md",
+      "bytes": 10063,
+      "sha256": "56968875b21f77dbb39ad297468e02102e6b24f28078b6f5817b2324da87fdf2"
+    },
+    {
+      "path": "docs/research/STRATEGIES.MD",
+      "bytes": 98349,
+      "sha256": "2257902c66b1212fade8665876f6ce8cf162d8094af45f15f272fe225397786a"
+    },
+    {
+      "path": "evaluation/README.md",
+      "bytes": 4384,
+      "sha256": "2dcc9ba98fbdf8673a92ee544a42ca8076b893008655cd68a758aa12910b19d9"
+    },
+    {
+      "path": "evaluation/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evaluation/archive/original_agent001.py",
+      "bytes": 39797,
+      "sha256": "fa7decf7be73fb905b9288bd26edcf35a8a478c6170d55f4083496c57968cf7e"
+    },
+    {
+      "path": "evaluation/audit.py",
+      "bytes": 7944,
+      "sha256": "baf5cf9f306739b1156497eb3cc83811e6eef2b6978022408871b91bd52b6575"
+    },
+    {
+      "path": "evaluation/earlier_baseline_scores.csv",
+      "bytes": 2065,
+      "sha256": "20630fcfef3db5f90ba87c537f50573a8b03c4cf46a7f165f4d146d594e7106d"
+    },
+    {
+      "path": "evaluation/evidence.zip",
+      "bytes": 600900,
+      "sha256": "d1c9ca650165419c176f771a9ddb0855a17ad823cc13741e8852e61e4ca116fc"
+    },
+    {
+      "path": "evaluation/restore_variants.py",
+      "bytes": 1897,
+      "sha256": "2675cb2a48d776812dad4f03d86f7c2bfe2db90e1eaaf7ef2b39dc1fe4ae475c"
+    },
+    {
+      "path": "evaluation/results/baseline.jsonl",
+      "bytes": 1339811,
+      "sha256": "5c61cd48d1297511f396b188edb281f17af8ec2d1c0a2f4bef259907cf2d9da5"
+    },
+    {
+      "path": "evaluation/results/by_opponent.json",
+      "bytes": 22227,
+      "sha256": "604fc850eb0074688c59ad90e31d08c8937fb9dc97e565c6ee9dfa05e3f51dfb"
+    },
+    {
+      "path": "evaluation/results/completion.json",
+      "bytes": 105,
+      "sha256": "42c31c54271876cac5c58fe8d69537c9f20109ea9a5653feb5cb82c00eb71b17"
+    },
+    {
+      "path": "evaluation/results/final-audit.json",
+      "bytes": 843,
+      "sha256": "0892e3c8d299d7a9f7f12cd56a759662e0c1d9d102dd1bf65806654751611220"
+    },
+    {
+      "path": "evaluation/results/final-validation.json",
+      "bytes": 39014,
+      "sha256": "566c16cfd3d16bca1bb4bb9318e3a227aa2bd4e8122949bd0432423781c66b5e"
+    },
+    {
+      "path": "evaluation/results/games.pgn",
+      "bytes": 181577,
+      "sha256": "772af2b8f492b3ab587a221921eba4a5dd0844c00b04052345e25bc342b26ca3"
+    },
+    {
+      "path": "evaluation/results/lane-0.jsonl",
+      "bytes": 393724,
+      "sha256": "be55169e409a11ca4c1d6904f899099dae95786d8c3aecae3d017b4a9f99a5f8"
+    },
+    {
+      "path": "evaluation/results/lane-1.jsonl",
+      "bytes": 422734,
+      "sha256": "033d0b8ae6c5353bbb158c2c35b69dbb7309f5839a7fb9f625fee51d1ccd986f"
+    },
+    {
+      "path": "evaluation/results/manifest.json",
+      "bytes": 65083,
+      "sha256": "4adee91c988a3d6d1fb6ada4c582e8d962e27742fe5efa53adfd048c339c4e92"
+    },
+    {
+      "path": "evaluation/results/retained.jsonl",
+      "bytes": 59621,
+      "sha256": "24fa18955d23bf9a7c5e259642e5cbd28280e4777501f303800fd250ab171553"
+    },
+    {
+      "path": "evaluation/results/scores.csv",
+      "bytes": 4087,
+      "sha256": "8f475d1e2223dfc48335202d7a6a772a1e7f962902fca1fc972935a63730bfd6"
+    },
+    {
+      "path": "evaluation/results/selection.json",
+      "bytes": 814,
+      "sha256": "bac8b858eeb29d7974f78ea18c6b885a85f347f10ccd24afdcd3beca3d8dbbe2"
+    },
+    {
+      "path": "evaluation/results/summary.json",
+      "bytes": 3990,
+      "sha256": "0402e0cb9625acf6fb25afccd33762a08bd630cb2a8ee8d6975fe6ff8ededa97"
+    },
+    {
+      "path": "experiments/COVERAGE.md",
+      "bytes": 11041,
+      "sha256": "49e28910bbeae06e650d9f8803da4744fa12d057ac6e1a3583b6223579b33c65"
+    },
+    {
+      "path": "experiments/REPORT.md",
+      "bytes": 2943,
+      "sha256": "814c2f6db60a004ce07da47390cb3e2f2a657593770350e7be60d8715f75feda"
+    },
+    {
+      "path": "experiments/__init__.py",
+      "bytes": 62,
+      "sha256": "672129298fd230cac6b06a0ccf8394b508f7668ea3ed2d9740d49f54c043c483"
+    },
+    {
+      "path": "experiments/analyze.py",
+      "bytes": 19788,
+      "sha256": "5edc352856e11c769c7c6bff55daf79818d11f85aa65acecbeac6055f990c1d5"
+    },
+    {
+      "path": "experiments/engine_core.py",
+      "bytes": 37299,
+      "sha256": "9bcc8c4de9d05dc5e337738882374bf0ea3d8f99436f506a21bed6dcfea14b60"
+    },
+    {
+      "path": "experiments/evaluate_b20.py",
+      "bytes": 9736,
+      "sha256": "b1a17ef8514b79fdca5ff1c657a331222c49997324a2b267f611ca2ab12fa561"
+    },
+    {
+      "path": "experiments/freeze.json",
+      "bytes": 34349,
+      "sha256": "06c4032026a6c0e8661283109833149ebb5e8838338355506f2c76691672320b"
+    },
+    {
+      "path": "experiments/generate_variants.py",
+      "bytes": 9557,
+      "sha256": "72b58b0892b9e8e6f3d6a6ef034158012e98bcc484198293d1d3446f6d3cc5a3"
+    },
+    {
+      "path": "experiments/league.py",
+      "bytes": 14530,
+      "sha256": "b3ed32db992f4f06a7f25c7162fe3c784deace8204c0d8fe307090cbeaf53a0c"
+    },
+    {
+      "path": "experiments/playoff.py",
+      "bytes": 10764,
+      "sha256": "7ebf2130f20c97811ed23299b9eae52615c0590b39ebf200782d79f8d5d77e2c"
+    },
+    {
+      "path": "experiments/positions.py",
+      "bytes": 1136,
+      "sha256": "2dea9e4dbd7b3cba8e747492cfb1116b15c18e3a9c957dec16a62351ce346976"
+    },
+    {
+      "path": "experiments/results/b20_vs_all/summary.md",
+      "bytes": 5784,
+      "sha256": "9826fa09ba5526b0917df5c34846a1d8b3d7a028d14484a93e7a3ea3edb153b7"
+    },
+    {
+      "path": "experiments/run_pairing.py",
+      "bytes": 2437,
+      "sha256": "0167f933c74b1a8e6895e8da8bea3875bf7654f61a0900b5aa18fbd488f20749"
+    },
+    {
+      "path": "experiments/tests/__init__.py",
+      "bytes": 49,
+      "sha256": "9577fc7063db76d6d1cd1fa13c53762a52a7948e8e0b729603451068a1b3a885"
+    },
+    {
+      "path": "experiments/tests/fixtures.py",
+      "bytes": 3390,
+      "sha256": "6adc7f0231802294f2f3fddd2d0b8b000981c90be496c058bf05e1ac364d8a62"
+    },
+    {
+      "path": "experiments/tests/helpers.py",
+      "bytes": 871,
+      "sha256": "02d665ef6f143b2ff8a7f6c4995ba9c108a4f7064b6e1a91e1ce40252deec011"
+    },
+    {
+      "path": "experiments/tests/test_analysis.py",
+      "bytes": 6568,
+      "sha256": "25de221d6e5fcfc82786e5069f31949df77257fc010f1e3ca60a9250f23ddd79"
+    },
+    {
+      "path": "experiments/tests/test_catalog.py",
+      "bytes": 2173,
+      "sha256": "bfc2bbc7e40790b3439f5b50c921aed6af0205213019a8eb24bc6cef6796a071"
+    },
+    {
+      "path": "experiments/tests/test_engine_lifecycle.py",
+      "bytes": 1942,
+      "sha256": "b13ee8fd8eb12a19ba2154e3a58dfa603bf3478f000324bd67e1c1ecfc790d95"
+    },
+    {
+      "path": "experiments/tests/test_engine_model.py",
+      "bytes": 5227,
+      "sha256": "6d5801102005e28ee2e24a9cc1a0907013cec767e7fe3227ddb121348fc37d0c"
+    },
+    {
+      "path": "experiments/tests/test_engine_rules.py",
+      "bytes": 4757,
+      "sha256": "7dfc887a2e37b14ba1b0783a5a7aed9a4bde5b8c970a9fb84eecb5e12f45673a"
+    },
+    {
+      "path": "experiments/tests/test_engine_search.py",
+      "bytes": 4494,
+      "sha256": "57c18fa6e93c7cc9dfcd5bf0b6223fd8e7e81d38f24eb0a7381c0d8e035a033d"
+    },
+    {
+      "path": "experiments/tests/test_generator.py",
+      "bytes": 3800,
+      "sha256": "7f231ebad630856dc75c890847d22eb56929617f76329f02981d1f60c0e0bb06"
+    },
+    {
+      "path": "experiments/tests/test_league.py",
+      "bytes": 6398,
+      "sha256": "368719d1f2fdbf1b9f8a6837ca23f6544b21cc5750b36b737d202ce759558703"
+    },
+    {
+      "path": "experiments/tests/test_packaging.py",
+      "bytes": 1784,
+      "sha256": "70253d3ddea682d730caba586cb48a8d99b48a7baa11107279ed26b78dc2a1ec"
+    },
+    {
+      "path": "experiments/tests/test_playoff.py",
+      "bytes": 5056,
+      "sha256": "bb799bcdd22c5a3b3c33038e9d845cac7609b13c6fe3342dd7f88c740cabd151"
+    },
+    {
+      "path": "experiments/variant_catalog.py",
+      "bytes": 16388,
+      "sha256": "741e9ade581ebbb9e5a31b70c051ea100903fcb96ab27cb77333e4af37933d4e"
+    },
+    {
+      "path": "public_agents/__init__.py",
+      "bytes": 119,
+      "sha256": "27d84fae4fc7a1e85bc79d93ed1288c5652388c66aa6a52e15b6f4093cfeae55"
+    },
+    {
+      "path": "public_agents/greedy_agent.py",
+      "bytes": 1068,
+      "sha256": "7bd9b30e30f78fba888c72da237b307acf6c905c930b4437929fe0096ce36973"
+    },
+    {
+      "path": "public_agents/random_agent.py",
+      "bytes": 587,
+      "sha256": "f18fa75809515067cfed069d68e197ad5e51bcde1da4e9ae2153aa51d1700bea"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 158,
+      "sha256": "23277ac907725da3a2c6d62efb344f49275fe46d87e88c0439aedb1f0f3e9fe1"
+    },
+    {
+      "path": "submission/Chess_agent_explaination.docx",
+      "bytes": 46995,
+      "sha256": "542d3c2e481415db64f98b770b37e85fa9220a63946542cb5b6ebe775fb06742"
+    },
+    {
+      "path": "submission/agent001.py",
+      "bytes": 52224,
+      "sha256": "8a1a4b859dcf8c357026d30b35540bb1bc317d19ae19fa24ecf4c60ac4184dda"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/fixtures/loss-positions.json",
+      "bytes": 3740,
+      "sha256": "6bf467ceaa3037c2e87c8c3fb3a72490dc21b67da966d665ffa7aa200481f5a0"
+    },
+    {
+      "path": "tests/test_submission.py",
+      "bytes": 4461,
+      "sha256": "b5cbffffcfaa64452e200c997c12ea423b2b9e600898a55bd5ec326f0be6f4a3"
+    },
+    {
+      "path": "uv.lock",
+      "bytes": 657,
+      "sha256": "abcdec5095502b4881dc7680523aef2b6560b0b56fadd59210a9d431f22d5b46"
+    }
+  ]
+}

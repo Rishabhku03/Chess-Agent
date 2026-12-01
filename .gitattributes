@@ -1,0 +1,4 @@
+# Preserve frozen source and evidence bytes, including their recorded hashes.
+* -text
+# Keep the shell launcher executable across platforms with Unix line endings.
+*.sh text eol=lf

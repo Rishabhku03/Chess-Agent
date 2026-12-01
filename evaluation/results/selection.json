@@ -1,0 +1,16 @@
+{
+  "selected_version": "candidate",
+  "source_sha256": "8a1a4b859dcf8c357026d30b35540bb1bc317d19ae19fa24ecf4c60ac4184dda",
+  "file_bytes": 52224,
+  "workspace_file": ".\\workspace\\agent001.py",
+  "submission_file": ".\\submission\\agent001.py",
+  "baseline_reused": true,
+  "baseline_points": 153.5,
+  "candidate_points": 180.0,
+  "games_per_version": 180,
+  "candidate_faults": 0,
+  "submission_ready": true,
+  "original_archive": ".\\.scratch\\anytime-improvement\\archive\\agent001.py",
+  "original_sha256": "fa7decf7be73fb905b9288bd26edcf35a8a478c6170d55f4083496c57968cf7e",
+  "selection_rule": "Candidate must pass validation, have zero faults, more total points than the reused baseline, and no selected-instructor aggregate regression. Report subgroup tradeoffs and timing limitations."
+}

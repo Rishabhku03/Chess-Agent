@@ -1,0 +1,3600 @@
+{
+  "run_id": "20261123T185425Z",
+  "positions": [
+    {
+      "moves": [],
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+    },
+    {
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6"
+      ],
+      "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3"
+    },
+    {
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "e7e6"
+      ],
+      "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3"
+    },
+    {
+      "moves": [
+        "c2c4",
+        "e7e5",
+        "b1c3",
+        "g8f6"
+      ],
+      "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq - 2 3"
+    }
+  ],
+  "seed": 73190247,
+  "teachers": {
+    "B1": "Standard",
+    "B19": "Standard",
+    "C1": "Advanced",
+    "C3": "Advanced"
+  },
+  "core_masks": [
+    1,
+    4
+  ],
+  "challenge": [
+    "B1",
+    "C1",
+    "B14",
+    "B18",
+    "B2",
+    "B21",
+    "B23",
+    "B27",
+    "B30",
+    "B31",
+    "B32",
+    "B33",
+    "B4",
+    "B41",
+    "B7",
+    "C2",
+    "C31",
+    "C8"
+  ],
+  "normal_pool": [
+    "B10",
+    "B11",
+    "B12",
+    "B15",
+    "B19",
+    "B22",
+    "B24",
+    "B25",
+    "B26",
+    "B28",
+    "B29",
+    "B3",
+    "B34",
+    "B35",
+    "B36",
+    "B37",
+    "B38",
+    "B39",
+    "B40",
+    "B42",
+    "B5",
+    "B6",
+    "B8"
+  ],
+  "advanced_pool": [
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C24",
+    "C25",
+    "C26",
+    "C29",
+    "C3",
+    "C30",
+    "C32",
+    "C33",
+    "C34",
+    "C35",
+    "C37",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C9"
+  ],
+  "additional_normal": [
+    "B5",
+    "B12",
+    "B15",
+    "B35",
+    "B26",
+    "B8",
+    "B11",
+    "B28",
+    "B22",
+    "B25",
+    "B29",
+    "B36"
+  ],
+  "additional_advanced": [
+    "C5",
+    "C32",
+    "C34",
+    "C29",
+    "C15",
+    "C4",
+    "C30",
+    "C12",
+    "C35",
+    "C24",
+    "C7",
+    "C37",
+    "C10"
+  ],
+  "selection_seed": 20261123,
+  "tasks": [
+    {
+      "category": "benchmark",
+      "opponent": "B1",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          3,
+          false
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "benchmark",
+      "opponent": "C1",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          3,
+          false
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B14",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B18",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B2",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B21",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B23",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B27",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B30",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B31",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B32",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B33",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B4",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B41",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B7",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C2",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C31",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C8",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C5",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C32",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C34",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C29",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C15",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C4",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C30",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C12",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C35",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C24",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C7",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C37",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C10",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B5",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B12",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B15",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B35",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B26",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B8",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B11",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B28",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B22",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B25",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B29",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B36",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    }
+  ],
+  "planned_games": 180,
+  "tier_definition": "Normal means Part B strategies/components; advanced means Part C hybrid designs. These are catalogue tiers, not measured strength. Approximate implementations retain their catalogue status.",
+  "sources": {
+    "old": {
+      "original": ".\\.scratch\\anytime-improvement\\archive\\agent001.py",
+      "sha256": "fa7decf7be73fb905b9288bd26edcf35a8a478c6170d55f4083496c57968cf7e",
+      "path": "evaluation/archive/original_agent001.py"
+    },
+    "candidate": {
+      "original": ".\\.scratch\\anytime-improvement\\candidate\\agent001.py",
+      "sha256": "8a1a4b859dcf8c357026d30b35540bb1bc317d19ae19fa24ecf4c60ac4184dda",
+      "path": "submission/agent001.py"
+    },
+    "B1": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B1.py",
+      "sha256": "406bb6b17de1d6c4e4d43da131d3fb3eb1300ceb1e76477627f28acd1947df13",
+      "path": "experiments/variants/B1.py"
+    },
+    "C1": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C1.py",
+      "sha256": "fbe93c1b0b45ee82b5c9232899835e76b6a4d6a0af212b679081419546bcf67f",
+      "path": "experiments/variants/C1.py"
+    },
+    "B14": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B14.py",
+      "sha256": "7e14f666bb5172703d9dd6acce3fe35782e7913b57683a8647ab22dba1acb55b",
+      "path": "experiments/variants/B14.py"
+    },
+    "B18": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B18.py",
+      "sha256": "9239d462241e8c72f67b399d8b3d89b77b7439b2d5ee7f1374b5bd17fcf7fa83",
+      "path": "experiments/variants/B18.py"
+    },
+    "B2": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B2.py",
+      "sha256": "7666a7a33b3f5fac172e6cc35663069b8331ae5137ec9d5bf5fa0a96c47d31a2",
+      "path": "experiments/variants/B2.py"
+    },
+    "B21": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B21.py",
+      "sha256": "e2e648de3e47d26034119d111b7f72659b06eab620e65c9ebd579c72f183321b",
+      "path": "experiments/variants/B21.py"
+    },
+    "B23": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B23.py",
+      "sha256": "75ccd70e2c1815ad02df88b585f062577d5b1700185a37c71a2ea5cb0808ad57",
+      "path": "experiments/variants/B23.py"
+    },
+    "B27": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B27.py",
+      "sha256": "2a8d427c56c6be091103debd423b04d83216f6da4dd737ce55b380ba3ded9bda",
+      "path": "experiments/variants/B27.py"
+    },
+    "B30": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B30.py",
+      "sha256": "41cccf9b8eec3b0c81b3ca64a74f4744501f7694021e1def752a9d0780e3668e",
+      "path": "experiments/variants/B30.py"
+    },
+    "B31": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B31.py",
+      "sha256": "7dacd24068251b29f9dd006902a7aae84b9bb914800685cc02fced5b3740e903",
+      "path": "experiments/variants/B31.py"
+    },
+    "B32": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B32.py",
+      "sha256": "a74feadaa96c7b481a9391bc45a336798652488e3cb882fbe32829922166bb22",
+      "path": "experiments/variants/B32.py"
+    },
+    "B33": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B33.py",
+      "sha256": "3f4e96df62e3bd2ee173ae6926d861cf5f011a9052f9d7546cbcca35363bb7a1",
+      "path": "experiments/variants/B33.py"
+    },
+    "B4": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B4.py",
+      "sha256": "058d426b0d92d8473a80497162e32638b5781834177ac6e529a15251eb301e24",
+      "path": "experiments/variants/B4.py"
+    },
+    "B41": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B41.py",
+      "sha256": "c4a016790eabd8a1b64f6695bb8fba2ae97d53aaa706b2a69c70c635c220d975",
+      "path": "experiments/variants/B41.py"
+    },
+    "B7": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B7.py",
+      "sha256": "7ae9813ed2e1d880d333894707bccabd093ba70c63719c73f58a36646f74605b",
+      "path": "experiments/variants/B7.py"
+    },
+    "C2": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C2.py",
+      "sha256": "b5fbabec7aa95570cbcf9570c260d88524ae95f66fb76824971a2a2ea2c63787",
+      "path": "experiments/variants/C2.py"
+    },
+    "C31": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C31.py",
+      "sha256": "c96b2a0e851a18ccf168b57bc60d7871432f02a8c327b618bd0e81663c896a0a",
+      "path": "experiments/variants/C31.py"
+    },
+    "C8": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C8.py",
+      "sha256": "ece11d94235453f0a4f82de26321ce47ab36b754c1d8de58028a24c203c606c8",
+      "path": "experiments/variants/C8.py"
+    },
+    "C5": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C5.py",
+      "sha256": "2d1e431e954453e50a532b55631ec0146744448a6e3836cb741d252e3db5cd22",
+      "path": "experiments/variants/C5.py"
+    },
+    "C32": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C32.py",
+      "sha256": "e36c467f7cbd1bfff0c10e1308045efda9e23c872f524a989afe53c2db8c23fb",
+      "path": "experiments/variants/C32.py"
+    },
+    "C34": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C34.py",
+      "sha256": "6e84cc6659def9620965633a167e1aea1a7deb197f4c6775162f31af39fb1816",
+      "path": "experiments/variants/C34.py"
+    },
+    "C29": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C29.py",
+      "sha256": "bf27bc2bce49cb5f56938c3d3a43e5242198e92b2fc98752e6ad9701e2114292",
+      "path": "experiments/variants/C29.py"
+    },
+    "C15": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C15.py",
+      "sha256": "e93035716c4ef94fdf45fd3cb3fee0b49a401b4f7ddb9ca4a90af8de8637bb4d",
+      "path": "experiments/variants/C15.py"
+    },
+    "C4": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C4.py",
+      "sha256": "e61c051656768ee279545d427298994b0d0c2008f1174d0651466f94ed8de7a7",
+      "path": "experiments/variants/C4.py"
+    },
+    "C30": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C30.py",
+      "sha256": "3dfc71333fab405fc8edc33bc31c3890614fe5ef977857d2218a921796c15aac",
+      "path": "experiments/variants/C30.py"
+    },
+    "C12": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C12.py",
+      "sha256": "0488d3e75170b71ec2bbd9e549369dcf8f5e889c72efa2d7be4500e60995f274",
+      "path": "experiments/variants/C12.py"
+    },
+    "C35": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C35.py",
+      "sha256": "296a416820d7205bcb4d6fd2291caa40a4e2dc9db17bf0ebd1f350fd857f8b1a",
+      "path": "experiments/variants/C35.py"
+    },
+    "C24": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C24.py",
+      "sha256": "34835e3a18b1421d1075dfa3de37a2b10dae5764e4999996ec72ad301b567118",
+      "path": "experiments/variants/C24.py"
+    },
+    "C7": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C7.py",
+      "sha256": "16b0c291330a2a7b527d08a700bcc8567febe90638a08a36ea9008d36ca3bb68",
+      "path": "experiments/variants/C7.py"
+    },
+    "C37": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C37.py",
+      "sha256": "92f2ba5cbc5660f09f94a22baf8eb80cd35d08e958b12b4b3a84c1cb950c4984",
+      "path": "experiments/variants/C37.py"
+    },
+    "C10": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\C10.py",
+      "sha256": "cc24101ce622f018b26ef12e16872094b5e03669bdd7cb0419d62aa4e63c1d82",
+      "path": "experiments/variants/C10.py"
+    },
+    "B5": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B5.py",
+      "sha256": "eda6f177db3af2e0acc96042f1fd97793cea71847e6e0819fbb0da714492ac58",
+      "path": "experiments/variants/B5.py"
+    },
+    "B12": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B12.py",
+      "sha256": "bca833cd0ad3ee52fd9500e62a5ec14be3382163e4f70f6b445f19532d00b1ab",
+      "path": "experiments/variants/B12.py"
+    },
+    "B15": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B15.py",
+      "sha256": "955515776029fef058c87ff2c985d53132ebb797429bc23f9da300e2c362bb4a",
+      "path": "experiments/variants/B15.py"
+    },
+    "B35": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B35.py",
+      "sha256": "8e557918210b2f4095414e04d968c0b762cde50b082201e9843cf777f2dddbf9",
+      "path": "experiments/variants/B35.py"
+    },
+    "B26": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B26.py",
+      "sha256": "10b6388bdb35e78127ea0d2639eb925d46e8e51f05e24d4b4f5b2a739885e4b0",
+      "path": "experiments/variants/B26.py"
+    },
+    "B8": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B8.py",
+      "sha256": "0222127e417980c4cd4c97db87af9ecfffd461d3d948a40f43a7e66e04e69cc4",
+      "path": "experiments/variants/B8.py"
+    },
+    "B11": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B11.py",
+      "sha256": "373a530cb8c63127846557f7c4ad08e2412b0b5f5d8912fad90130ad30322215",
+      "path": "experiments/variants/B11.py"
+    },
+    "B28": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B28.py",
+      "sha256": "7a09c360622c7e25d3075ffeb5174559680ccebf9150abbc642d7f407cd27c4f",
+      "path": "experiments/variants/B28.py"
+    },
+    "B22": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B22.py",
+      "sha256": "1c40a3db7bee06434a0ac2bf4d91ac67e45e31251f92dd95981863185de1bbc4",
+      "path": "experiments/variants/B22.py"
+    },
+    "B25": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B25.py",
+      "sha256": "e39063d9aa997f2864d36ac5ba03cb790fbe53b0e7a09ea627acab4ac7a0fb28",
+      "path": "experiments/variants/B25.py"
+    },
+    "B29": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B29.py",
+      "sha256": "8327ef4b9d79a62c9431efccafd46450b2b753e392f8353d6105cd457e4af9d0",
+      "path": "experiments/variants/B29.py"
+    },
+    "B36": {
+      "original": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z\\sources\\B36.py",
+      "sha256": "986c066db59f15b5a4c96916e873ed244171a0bc7e5c754794b5ce0cb1841ed2",
+      "path": "experiments/variants/B36.py"
+    }
+  },
+  "selection_rule": "Candidate must pass validation, have zero faults, more total points than the reused baseline, and no selected-instructor aggregate regression. Report subgroup tradeoffs and timing limitations.",
+  "limitations": [
+    "Hidden instructor agents, openings and seeds unavailable.",
+    "Local generated variants substitute for actual classmates.",
+    "Target-agent qualification games only; no class ranking or knockout claim.",
+    "Windows memory commit cap and CPU affinity; no Linux sandbox, network isolation, or read-only mount.",
+    "Import/startup precedes per-worker Job Object attachment; no agent code modified."
+  ],
+  "id_namespace": "20261123T184511Z",
+  "baseline_reused": true,
+  "baseline_reference_id": "20261123T163549Z",
+  "baseline_reference_run": ".\\.scratch\\independent-evaluation\\runs\\20261123T163549Z",
+  "comparison_tasks": [
+    {
+      "category": "benchmark",
+      "opponent": "B1",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          3,
+          false
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "benchmark",
+      "opponent": "B1",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          3,
+          false
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "benchmark",
+      "opponent": "C1",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          3,
+          false
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "benchmark",
+      "opponent": "C1",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          3,
+          false
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B14",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B14",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B18",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B18",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B2",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B2",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B21",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B21",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B23",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B23",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B27",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B27",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B30",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B30",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B31",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B31",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B32",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B32",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B33",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B33",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B4",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B4",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B41",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B41",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B7",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "B7",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C2",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C2",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C31",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C31",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C8",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C8",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "challenge"
+    },
+    {
+      "category": "student",
+      "opponent": "C5",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C5",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C32",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C32",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C34",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C34",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C29",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C29",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C15",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C15",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C4",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C4",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C30",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C30",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C12",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C12",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C35",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C35",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C24",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C24",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C7",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C7",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C37",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C37",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C10",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "C10",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B5",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B5",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B12",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B12",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B15",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B15",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B35",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B35",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B26",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B26",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B8",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B8",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B11",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B11",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B28",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B28",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B22",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B22",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B25",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B25",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B29",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B29",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B36",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "old",
+      "selection_group": "additional"
+    },
+    {
+      "category": "student",
+      "opponent": "B36",
+      "games": [
+        [
+          0,
+          true
+        ],
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ]
+      ],
+      "version": "candidate",
+      "selection_group": "additional"
+    }
+  ],
+  "comparison_games": 360,
+  "retained_complete_candidate_series": [
+    "B1"
+  ],
+  "discarded_partial_candidate_series": [
+    {
+      "opponent": "C1",
+      "completed_games_in_interrupted_series": 6
+    }
+  ],
+  "candidate_games_remaining": 172
+}

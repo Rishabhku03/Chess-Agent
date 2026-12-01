@@ -1,0 +1,127 @@
+{
+  "fresh_position_reproductions": [
+    {
+      "opponent": "C1",
+      "move_number": 10,
+      "fen": "r1b2rk1/pppnqppp/3b1n2/1B1PN3/3P1B2/2N4P/PPP2PP1/R2QK2R w KQ - 3 10",
+      "recorded_move": "Rb1",
+      "recorded_clock_before": 24.540999999898492,
+      "fresh_move": "Rb1",
+      "alphabetical_fallback": "Rb1",
+      "fresh_search": {
+        "best_move": "a1b1",
+        "score": -100000,
+        "depth": 0,
+        "nodes": 1388,
+        "elapsed": 0.9059999999881256
+      },
+      "opponent_mates_in_one_after_recorded_move": []
+    },
+    {
+      "opponent": "C1",
+      "move_number": 11,
+      "fen": "r1b2rk1/pppnqppp/3b4/1B1nN3/3P1B2/2N4P/PPP2PP1/1R1QK2R w K - 0 11",
+      "recorded_move": "a3",
+      "recorded_clock_before": 23.934999999881263,
+      "fresh_move": "a3",
+      "alphabetical_fallback": "a3",
+      "fresh_search": {
+        "best_move": "a2a3",
+        "score": -100000,
+        "depth": 0,
+        "nodes": 1520,
+        "elapsed": 0.9060000000172295
+      },
+      "opponent_mates_in_one_after_recorded_move": []
+    },
+    {
+      "opponent": "C1",
+      "move_number": 20,
+      "fen": "r1br2k1/1P1nqppp/3b4/1Bp1N3/3P1n2/2N4P/RPP2PP1/3QK2R w K - 1 20",
+      "recorded_move": "Ra1",
+      "recorded_clock_before": 18.89899999990595,
+      "fresh_move": "Ra1",
+      "alphabetical_fallback": "Ra1",
+      "fresh_search": {
+        "best_move": "a2a1",
+        "score": -100000,
+        "depth": 0,
+        "nodes": 1307,
+        "elapsed": 0.7660000000032596
+      },
+      "opponent_mates_in_one_after_recorded_move": []
+    },
+    {
+      "opponent": "C1",
+      "move_number": 33,
+      "fen": "1b1r2k1/3nqppp/8/2P1N3/3P1n2/2N4P/B1P2PP1/3QK2R w K - 1 33",
+      "recorded_move": "Bb1",
+      "recorded_clock_before": 14.125000000081513,
+      "fresh_move": "Bb1",
+      "alphabetical_fallback": "Bb1",
+      "fresh_search": {
+        "best_move": "a2b1",
+        "score": -100000,
+        "depth": 0,
+        "nodes": 1204,
+        "elapsed": 0.5779999999795109
+      },
+      "opponent_mates_in_one_after_recorded_move": []
+    },
+    {
+      "opponent": "C1",
+      "move_number": 39,
+      "fen": "3r1k2/2b2ppp/8/2P5/3PNn2/4QP1q/2P2P2/1B3RK1 w - - 2 39",
+      "recorded_move": "c6",
+      "recorded_clock_before": 12.643000000133206,
+      "fresh_move": "c6",
+      "alphabetical_fallback": "Ba2",
+      "fresh_search": {
+        "best_move": "c5c6",
+        "score": 224,
+        "depth": 1,
+        "nodes": 1424,
+        "elapsed": 0.5150000000139698
+      },
+      "opponent_mates_in_one_after_recorded_move": [
+        "Qg2#"
+      ]
+    },
+    {
+      "opponent": "B1",
+      "move_number": 21,
+      "fen": "rn1q4/1Q2b1p1/3p1pk1/p7/3NPp2/P7/1PP2PPr/3RR1K1 w - - 0 21",
+      "recorded_move": "Qxa8",
+      "recorded_clock_before": 18.435999999986976,
+      "fresh_move": "Qxa8",
+      "alphabetical_fallback": "a4",
+      "fresh_search": {
+        "best_move": "b7a8",
+        "score": 459,
+        "depth": 1,
+        "nodes": 1680,
+        "elapsed": 0.75
+      },
+      "opponent_mates_in_one_after_recorded_move": []
+    },
+    {
+      "opponent": "B1",
+      "move_number": 22,
+      "fen": "Qn5q/4b1p1/3p1pk1/p7/3NPp2/P7/1PP2PPr/3RR1K1 w - - 1 22",
+      "recorded_move": "Qxa5",
+      "recorded_clock_before": 17.985999999986976,
+      "fresh_move": "Qxa5",
+      "alphabetical_fallback": "a4",
+      "fresh_search": {
+        "best_move": "a8a5",
+        "score": 597,
+        "depth": 1,
+        "nodes": 1771,
+        "elapsed": 0.7349999999860302
+      },
+      "opponent_mates_in_one_after_recorded_move": [
+        "Rh1#"
+      ]
+    }
+  ]
+}

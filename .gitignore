@@ -1,0 +1,18 @@
+# Local environments and generated practice runs
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.scratch/
+.opencode/
+.idea/
+.vscode/
+local_runs/
+*.log
+
+# Restore archived opponents locally when running historical experiments.
+experiments/variants/
+experiments/results/
+workspace/
